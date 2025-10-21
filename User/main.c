@@ -26,8 +26,6 @@ int main(void){
         PONG_Colision_Barra();
         PONG_Colision_Borde();
         PONG_Dibujar();
-        //Pelota.Posicion.x %= 127;
-        //Pelota.Posicion.y %= 63;
     }
 }
 

@@ -15,6 +15,9 @@
 #include "ADC_MULTI_CHANNEL.h"
 #include "OLED_SSD1306.h"
 
+#define Width 128
+#define Height 64
+
 typedef struct {
     int x;
     int y;
@@ -40,8 +43,8 @@ typedef struct{
 
 extern const uint8_t Linea_Punteada[];
 
-void Imprimir_Marcador(uint8_t X, uint8_t Y, uint8_t Score);
-void Imprimir_Barra(uint8_t X, uint8_t Y);
+void PONG_Imprimir_Marcador(uint8_t X, uint8_t Y, uint8_t Score);
+void PONG_Imprimir_Barra(uint8_t X, uint8_t Y);
 void PONG_Init(void);
 void PONG_Colision_Borde(void);
 void PONG_Colision_Barra(void);

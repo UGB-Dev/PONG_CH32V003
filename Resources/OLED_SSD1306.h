@@ -17,7 +17,6 @@
 
 extern const uint8_t Config_OLED[];
 extern const uint8_t OLED_FONT[];
-extern const int32_t Cos_Sin[][2];
 extern uint8_t Buffer[];
 
 void Dato_(void);
